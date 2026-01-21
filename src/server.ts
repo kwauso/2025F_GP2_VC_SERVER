@@ -20,7 +20,8 @@ import path from 'node:path'
 import { decodeProtectedHeader, decodeJwt } from 'jose'
 
 const PORT = Number.parseInt(process.env.PORT ?? '8080', 10)
-const BASE_URL = process.env.BASE_URL ?? `http://localhost:${PORT}`
+//const BASE_URL = process.env.BASE_URL ?? `http://localhost:${PORT}`
+const BASE_URL = process.env.BASE_URL ?? `http://issuer.eunos.tech/`
 const SKIP_PROOF_VERIFICATION = process.env.SKIP_PROOF_VERIFICATION === 'true'
 
 const app = new Hono()

@@ -11,7 +11,21 @@
       "format": "jwt_vc_json",
       "scope": "MyCredential",
       "credential_definition": {
-        "type": ["VerifiableCredential", "MyCredential"]
+        "type": ["VerifiableCredential", "MyCredential"],
+        "credentialSubject": {
+          "name": {
+            "mandatory": false,
+            "value_type": "string"
+          },
+          "from": {
+            "mandatory": false,
+            "value_type": "string"
+          },
+          "issued_at": {
+            "mandatory": false,
+            "value_type": "string"
+          }
+        }
       },
       "credential_signing_alg_values_supported": ["ES256"],
       "proof_types_supported": {
