@@ -1,0 +1,1 @@
+{"version":3,"file":"client-id.types.js","sourceRoot":"","sources":["../src/client-id.types.ts"],"names":[],"mappings":";;;AAAA,6BAAuB;AAEvB,MAAM,cAAc,GAAG,OAAC,CAAC,MAAM,EAAE,CAAC,GAAG,EAAE,CAAC,KAAK,CAAC,UAAU,CAAC,CAAA;AAGlD,MAAM,QAAQ,GAAG,CAAC,KAAe,EAAE,EAAE,CAAC,cAAc,CAAC,KAAK,CAAC,KAAK,CAAC,CAAA;AAA3D,QAAA,QAAQ,YAAmD;AACxE,gBAAQ,CAAC,MAAM,GAAG,cAAc,CAAA"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"pre-authorized-code.types.js","sourceRoot":"","sources":["../src/pre-authorized-code.types.ts"],"names":[],"mappings":";;;AAAA,6BAAuB;AAEvB,MAAM,uBAAuB,GAAG,OAAC,CAAC,MAAM,EAAE,CAAC,KAAK,CAAC,mBAAmB,CAAC,CAAA;AAG9D,MAAM,iBAAiB,GAAG,CAAC,KAAc,EAAE,EAAE,CAAC,uBAAuB,CAAC,KAAK,CAAC,KAAK,CAAC,CAAA;AAA5E,QAAA,iBAAiB,qBAA2D;AACzF,yBAAiB,CAAC,MAAM,GAAG,uBAAuB,CAAA"}

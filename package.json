@@ -1,0 +1,27 @@
+{
+  "name": "vc-server-test",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "pnpm build && node --enable-source-maps dist/server.js",
+    "start": "node --enable-source-maps dist/server.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.9",
+    "@trustknots/vcknots": "^0.2.1",
+    "hono": "^4.11.4",
+    "jose": "4.15.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "jose": "4.15.5"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.10",
+    "typescript": "^5.7.3"
+  }
+}
+

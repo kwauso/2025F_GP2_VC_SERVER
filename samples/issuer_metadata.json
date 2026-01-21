@@ -1,0 +1,30 @@
+{
+  "display": [
+    {
+      "name": "VC Issuer (dev)",
+      "locale": "ja-JP",
+      "description": "Development issuer powered by @trustknots/vcknots"
+    }
+  ],
+  "credential_configurations_supported": {
+    "MyCredential": {
+      "format": "jwt_vc_json",
+      "scope": "MyCredential",
+      "credential_definition": {
+        "type": ["VerifiableCredential", "MyCredential"]
+      },
+      "credential_signing_alg_values_supported": ["ES256"],
+      "proof_types_supported": {
+        "jwt": { "proof_signing_alg_values_supported": ["ES256"] }
+      },
+      "display": [
+        {
+          "name": "MyCredential",
+          "locale": "ja-JP",
+          "description": "Example credential"
+        }
+      ]
+    }
+  }
+}
+
